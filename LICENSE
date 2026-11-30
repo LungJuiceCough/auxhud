@@ -1,0 +1,47 @@
+AuxHUD Software Licence
+
+Copyright (c) 2026 the AuxHUD author. All rights reserved.
+
+AuxHUD (the Windows hub app, the Android app, the cockpit interface they serve, and their
+documentation, together "the Software") is proprietary. It is licensed, not sold.
+
+1. Licence. You may download the Software from an official AuxHUD source (this repository's
+   releases or https://auxhud.com), install it on devices you own or control, and use it for your
+   personal, non-commercial use.
+
+2. Restrictions. Except as this licence allows or as applicable law permits despite this
+   limitation, you may not:
+   a. copy, redistribute, publish, sell, rent, lend, sublicense or host the Software or any
+      part of it, including by mirroring the downloads;
+   b. modify, translate or create derivative works of the Software;
+   c. decompile, disassemble or reverse engineer the Software, or attempt to extract its source
+      code;
+   d. remove or alter any copyright, licence or third-party notice in the Software; or
+   e. use the Software in violation of any law or of the terms of service of any game it is used
+      with.
+
+3. Third-party components. The Software includes open-source components. They are licensed to
+   you under their own licences, listed in THIRD-PARTY-NOTICES.txt, and nothing in this licence
+   limits your rights under those licences.
+
+4. Changes and future versions. The author may change, add paid features to, or stop offering
+   the Software at any time. Later versions may be released under different terms. This licence
+   applies to the version it accompanies.
+
+5. Ownership. The author keeps all rights, title and interest in the Software, including all
+   intellectual property rights, except the rights expressly granted here.
+
+6. Termination. This licence ends automatically if you break it. You must then stop using and
+   delete the Software.
+
+7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+8. Limitation of liability. TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR
+   BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE, INCLUDING
+   ANY EFFECT ON GAMES, ACCOUNTS, DEVICES OR DATA.
+
+9. Not affiliated. AuxHUD is an unofficial tool and is not affiliated with, endorsed by or
+   reviewed by Cloud Imperium Games. Star Citizen is a trademark of Cloud Imperium Rights LLC.
