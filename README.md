@@ -12,12 +12,15 @@ AuxHUD turns a tablet, phone or spare monitor into touch-screen cockpit displays
 
 - **Cockpit HUD** built around a multi-function display with pages for power, shields, weapons, quantum travel and ship status. Page keys light amber or red when a system reports a fault.
 - **Real-feeling controls:** breaker paddles, guarded switches, gear handles, rocker switches, rotary knobs, throttle levers, gauges, counters and annunciator panels, with switch sounds and vibration.
-- **Cockpit styles** that change the whole look, not just the colours: Industrial (rugged, amber CRT) and Mil-Spec (military avionics), plus Civil, Flagship and Utility in an earlier form.
-- **Layouts per activity:** Flight, Combat, Mining, Salvage, Travel and Custom. Arrange mode lets you add, move and resize any control.
+- **Cockpit styles** that change the whole look, not just the colours: Industrial (rugged, amber CRT) and Mil-Spec (military avionics).
+- **Layouts per activity:** Flight, Combat, Mining, Salvage, Travel, Custom and On Foot. The layout can switch by itself when you sit down, change seat or get out. Arrange mode lets you add, move and resize any control.
 - **Ship controls** through your own Star Citizen keybinds (Keys mode). Weapons fire is never sent.
+- **Party and friends:** add friends with a friend code, see who is online or in game, invite them to a party and follow your crew's health, place, ship and seat. An alert sounds when a crewmate goes down.
+- **Notices** for friend requests, party invites and join requests, answered with one tap from the bell in the top bar.
 - **Logbook** of places, quantum jumps and play time; **Manifest** for cargo orders; **Black Box** flight recorder with CSV export; audible alerts for overspeed, low fuel, gear and pull-up warnings.
 - **Several screens at once**, kept in sync, each with its own layout.
-- **Private by design:** only devices you pair can connect, and only on your home network. Nothing is sent to the internet.
+- **In-app updates:** the hub tells you when a new version is out, and the Windows and Android apps download and install it for you.
+- **Private by design:** only devices you pair can connect, and only on your home network. The party link is off until you switch it on at the PC, and it shares only what is listed under [Party and friends](#party-and-friends).
 
 ![Industrial style](images/hud-industrial.png)
 
@@ -78,6 +81,32 @@ Star Citizen 4.10 has no official control interface for outside apps, so AuxHUD 
 - Switches check the ship's state first, so "gear down" does nothing if the gear is already down.
 - Weapons fire is never sent. Self destruct and eject sit under guarded covers.
 
+## Party and friends
+
+Fly with friends who also run AuxHUD and keep an eye on each other from the **PARTY** page.
+
+![Party crew page](images/party-industrial.png)
+
+1. On the PC, open **Systems → Party** and switch on **Party link**. Set your callsign.
+2. Under **Add a friend**, share your friend code (`FRD-…`) with a friend and enter theirs. Both of you accept, and the friend shows up in your list as OFFLINE, ONLINE, IN GAME or IN PARTY.
+3. Choose **HOST PARTY**, then **INVITE** a friend, or ask to **JOIN** a friend's party. The host always decides who gets in, including friends of other crewmates.
+
+![Friends list](images/friends-industrial.png)
+
+Requests and invites arrive at the bell in the top bar, on every screen.
+
+![Notices](images/notices-milspec.png)
+
+What a party shares: your callsign, health, downed or dead state, place, ship and seat, only with the crew in your party. Friends see only whether you are online, in game or in a party (or nothing, with **APPEAR OFFLINE**). Hubs connect to each other directly: the host's hub asks your router to open one party port (47123 by default) or connects through it by hole punching, and the public Hyperswarm network is used only to find each other. There are no accounts and no AuxHUD servers. Your friends list is saved on your PC; the party itself ends when the host closes it.
+
+<img src="images/phone-party.png" alt="Party page on a phone" width="300">
+
+## Updates
+
+When a new version is out, the tray menu says so and a lamp lights on **Systems → Server**. In the Windows app on the PC and in the Android app, **Download** fetches it and **Install** puts it in place; on other devices the key opens the download. The check only sends the app version and can be switched off on the PC.
+
+![Update notice](images/update-industrial.png)
+
 ## What the game reports
 
 | Data | Source |
@@ -97,6 +126,7 @@ Star Citizen 4.10 has no official control interface for outside apps, so AuxHUD 
 - **Tablet can't find the PC**: both must be on the same Wi-Fi or network, the Windows network must be set to *Private*, and AuxHUD must be allowed through the firewall. You can also type the PC's address shown in the tray menu.
 - **"The server port is already in use"**: another copy of AuxHUD is running. Close it, then choose **Restart server** in the tray menu.
 - **Keys do nothing**: Keys mode must be allowed on the PC (**Systems → Keys**) and Star Citizen must be the active window.
+- **Friends can't reach your party**: the link lamps on **Systems → Party** show DIRECT, PUNCHED or NO LINK. If your router does not open the port by itself, forward TCP port 47123 to the PC by hand, or let a friend with a direct link host.
 - Settings, layouts and flight logs are kept in `%APPDATA%\AuxHUD\data`. The installer and the portable app share them. Uninstalling keeps them.
 
 ## Known limitations
