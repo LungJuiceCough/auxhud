@@ -75,7 +75,7 @@ Paired devices are listed under **Systems → Devices**, where you can rename th
 
 ## Ship controls (Keys mode)
 
-Star Citizen 4.10 has no official control interface for outside apps, so AuxHUD can press your own keybinds instead. Turn it on at the PC in **Systems → Keys**, then pick **Keys** with the **CTRL** key in the bottom bar.
+Star Citizen does not yet open a control interface to outside apps, so AuxHUD can press your own keybinds instead. The **API** setting on the same switch is already built in, ready for when the game opens that interface. Turn it on at the PC in **Systems → Keys**, then pick **Keys** with the **CTRL** key in the bottom bar.
 
 - Keys are only sent while Star Citizen is the active window.
 - Switches check the ship's state first, so "gear down" does nothing if the gear is already down.
@@ -109,6 +109,8 @@ When a new version is out, the tray menu says so and a lamp lights on **Systems 
 
 ## What the game reports
 
+Some telemetry is not provided by the game yet. Once it is, AuxHUD is already built to use it right away.
+
 | Data | Source |
 | --- | --- |
 | Speed, G-force, altitude, vertical speed, heading | Live telemetry |
@@ -117,7 +119,7 @@ When a new version is out, the tray menu says so and a lamp lights on **Systems 
 | Health, oxygen, aUEC, seat and crew role | Live telemetry |
 | Location, quantum routes, play time, cargo orders | Game log |
 | Power pip levels | Set in AuxHUD per ship (the game does not report them) |
-| Hull, shields, master mode | Ready in AuxHUD; not reported by the game in 4.10 |
+| Hull, shields, master mode | Ready in AuxHUD; not reported by the game yet |
 | Signatures, radar contacts, missiles | Not reported by the game |
 
 ## Troubleshooting
