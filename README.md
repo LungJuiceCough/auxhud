@@ -20,7 +20,7 @@ AuxHUD turns a tablet, phone or spare monitor into touch-screen cockpit displays
 - **Logbook** of places, quantum jumps and play time; **Manifest** for cargo orders; **Black Box** flight recorder with CSV export; audible alerts for overspeed, low fuel, gear and pull-up warnings.
 - **Several screens at once**, kept in sync, each with its own layout.
 - **In-app updates:** the hub tells you when a new version is out, and the Windows and Android apps download and install it for you.
-- **Private by design:** only devices you pair can connect, and only on your home network. The party link is off until you switch it on at the PC, and it shares only what is listed under [Party and friends](#party-and-friends).
+- **Private by design:** only devices you pair can connect, and only on your home network. The Android app and the Windows app talk to the hub over an [encrypted link](#encrypted-link) locked to your PC. The party link is off until you switch it on at the PC, and it shares only what is listed under [Party and friends](#party-and-friends).
 
 ![Industrial style](images/hud-industrial.png)
 
@@ -72,6 +72,15 @@ AuxHUD looks for the game on all drives. If it can't find it, set the location i
 Paired devices are listed under **Systems → Devices**, where you can rename them, make them view-only or remove them.
 
 ![Tablet view](images/tablet-milspec.png)
+
+## Encrypted link
+
+The first time it runs, the hub on your PC makes its own security certificate. Screens that use the **Android app**, or the **Windows app** on a second PC, then talk to the hub over an encrypted link, so nobody else on your network can read or change what passes between them.
+
+- **Locked to your PC.** When the app pairs (or scans the hub's QR code), it remembers that hub's certificate. If a different machine ever answers at that address, the app refuses to connect and shows **HUB IDENTITY CHANGED** instead of sending anything. If you moved AuxHUD to a new PC or deleted its data folder, scan the hub's QR code again, or choose **Pair again** to start fresh with a new code.
+- **Screens already paired** switch to the encrypted link by themselves after updating; there is nothing to set up.
+- **Web browsers** (iPad, iPhone, any browser) keep working on the plain home-network link, so you never see browser security warnings. Pairing still protects them.
+- **Systems → Devices** marks each screen **Sealed** (encrypted app) or **Open** (web browser). Switch on **Encrypted screens only** at the PC to turn away Open screens; screens turned away are told why.
 
 ## Ship controls (Keys mode)
 
@@ -125,6 +134,7 @@ Some telemetry is not provided by the game yet. Once it is, AuxHUD is already bu
 ## Troubleshooting
 
 - **"Waiting for the game"**: run **Systems → Game setup check**, make sure the launcher was fully closed after `setx`, and restart the game.
+- **HUB IDENTITY CHANGED** on a tablet or phone: the hub answering is not the one the app paired with (for example a new PC, or the hub's data folder was deleted). Scan the hub's QR code again (**Pair a device…** in the tray menu), or choose **Pair again** on the tablet.
 - **Tablet can't find the PC**: both must be on the same Wi-Fi or network, the Windows network must be set to *Private*, and AuxHUD must be allowed through the firewall. You can also type the PC's address shown in the tray menu.
 - **"The server port is already in use"**: another copy of AuxHUD is running. Close it, then choose **Restart server** in the tray menu.
 - **Keys do nothing**: Keys mode must be allowed on the PC (**Systems → Keys**) and Star Citizen must be the active window.
