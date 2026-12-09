@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-label="AuxHUD: cockpit displays and switch panels for your tablet">
+<title>AuxHUD</title>
+<defs>
+<linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#141b21"/>
+<stop offset="1" stop-color="#080b0e"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0b1216"/>
+<stop offset="1" stop-color="#05080a"/>
+</linearGradient>
+<linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#c0cdd4"/>
+</linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".5" stop-color="#fff" stop-opacity=".07"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+<rect width="4" height="2" fill="#fff" fill-opacity=".018"/>
+</pattern>
+<filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+<feGaussianBlur stdDeviation="5" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="screen"><rect x="40" y="34" width="1200" height="232" rx="6"/></clipPath>
+<style>
+/* lettering draws on once, then the accent steps through the three cockpit looks */
+.draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s cubic-bezier(.6,0,.2,1) forwards; }
+.d2 { animation-delay: .25s } .d3 { animation-delay: .5s } .d4 { animation-delay: .75s } .d5 { animation-delay: 1s } .d6 { animation-delay: 1.25s }
+@keyframes draw { to { stroke-dashoffset: 0 } }
+.acc-s { stroke: #f0a73c; animation: accs 12s 2.4s infinite; }
+.acc-f { fill: #f0a73c; animation: accf 12s 2.4s infinite; }
+@keyframes accs { 0%,28% { stroke: #f0a73c } 33%,61% { stroke: #4fe3c6 } 66%,95% { stroke: #8fe6f5 } 100% { stroke: #f0a73c } }
+@keyframes accf { 0%,28% { fill: #f0a73c } 33%,61% { fill: #4fe3c6 } 66%,95% { fill: #8fe6f5 } 100% { fill: #f0a73c } }
+.mark { opacity: 0; animation: up .6s ease-out .1s forwards; }
+.tag { opacity: 0; animation: up .8s ease-out 1.9s forwards; }
+@keyframes up { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+.lamp { opacity: .16; }
+.l1 { animation: lamp 12s 2.4s infinite; } .l2 { animation: lamp 12s 6.4s infinite; } .l3 { animation: lamp 12s 10.4s infinite; }
+@keyframes lamp { 0% { opacity: .16 } 2%,30% { opacity: 1 } 34%,100% { opacity: .16 } }
+.lab { fill: #5d6c75; }
+.lb1 { animation: lab 12s 2.4s infinite; } .lb2 { animation: lab 12s 6.4s infinite; } .lb3 { animation: lab 12s 10.4s infinite; }
+@keyframes lab { 0% { fill: #5d6c75 } 2%,30% { fill: #e8eef1 } 34%,100% { fill: #5d6c75 } }
+.sweep { animation: sweep 6s 2.2s linear infinite; transform: translateX(-420px); }
+@keyframes sweep { from { transform: translateX(-420px) } 60%,to { transform: translateX(1300px) } }
+@media (prefers-reduced-motion: reduce) {
+  .draw { animation: none; stroke-dashoffset: 0 } .mark, .tag { animation: none; opacity: 1 }
+  .acc-s, .acc-f, .lamp, .lab, .sweep { animation: none } .l1 { opacity: 1 } .lb1 { fill: #e8eef1 }
+}
+</style>
+</defs>
+
+<!-- bezel -->
+<rect x="8" y="8" width="1264" height="284" rx="14" fill="url(#plate)" stroke="#2a343b" stroke-width="2"/>
+<rect x="40" y="34" width="1200" height="232" rx="6" fill="url(#glass)" stroke="#000" stroke-width="3"/>
+<g fill="#2a343b"><circle cx="24" cy="24" r="4"/><circle cx="1256" cy="24" r="4"/><circle cx="24" cy="276" r="4"/><circle cx="1256" cy="276" r="4"/></g>
+
+<g clip-path="url(#screen)">
+<rect x="40" y="34" width="1200" height="232" fill="url(#scan)"/>
+<rect class="sweep" x="40" y="34" width="360" height="232" fill="url(#sweep)"/>
+
+<g transform="translate(88 0)">
+<!-- emblem -->
+<g class="mark">
+<g transform="translate(220 132) scale(.34) translate(-256 -256)">
+<g fill="none" stroke="#8ea3ad" stroke-width="14" stroke-linecap="square">
+<path d="M60 124V60H124"/><path d="M452 124V60H388"/><path d="M60 388V452H124"/><path d="M452 388V452H388"/>
+</g>
+<polygon points="256,94 380,420 322,420 256,246 190,420 132,420" fill="url(#white)"/>
+<path d="M64 317H230M282 317H448" stroke="#05080a" stroke-width="34"/>
+<g filter="url(#glow)" class="acc-f">
+<rect x="64" y="306" width="166" height="22"/><rect x="282" y="306" width="166" height="22"/>
+<rect x="245" y="306" width="22" height="22" transform="rotate(45 256 317)"/>
+</g>
+</g>
+</g>
+
+<!-- drawn lettering (the brand's own strokes) -->
+<g transform="translate(340 82) scale(.8)" fill="none" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="1.5">
+<g class="acc-s" filter="url(#glow)">
+<path class="draw" pathLength="1" transform="translate(4,4)" d="M0,100 L60,0 L120,100"/>
+<path class="draw d2" pathLength="1" transform="translate(154,4)" d="M0,38 V100 H78 V38"/>
+<path class="draw d3" pathLength="1" transform="translate(262,4)" d="M0,38 L78,100"/>
+<path class="draw d3" pathLength="1" transform="translate(262,4)" d="M78,38 L0,100"/>
+</g>
+<g stroke="#f3f6f7">
+<path class="draw d4" pathLength="1" transform="translate(370,4)" d="M0,0 V100"/>
+<path class="draw d4" pathLength="1" transform="translate(370,4)" d="M116,0 V100"/>
+<path class="draw d4" pathLength="1" transform="translate(370,4)" d="M0,50 H97.2"/>
+<path class="draw d5" pathLength="1" transform="translate(516,4)" d="M0,0 V86 Q0,100 14,100 H102 Q116,100 116,86 V0"/>
+<path class="draw d6" pathLength="1" transform="translate(662,4)" d="M0,22.8 V100 H96 Q116,100 116,80 V20 Q116,0 96,0 H22.8"/>
+</g>
+</g>
+
+<!-- tagline and look lamps -->
+<g class="tag" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="17" letter-spacing="3.5" font-weight="700">
+<text x="343" y="208" fill="#a9b7bf">TOUCH-SCREEN COCKPIT DISPLAYS FOR STAR CITIZEN</text>
+<g transform="translate(343 232)">
+<rect class="lamp l1" width="26" height="8" rx="2" fill="#f0a73c" filter="url(#glow)"/>
+<text class="lab lb1" x="36" y="9" font-size="13" letter-spacing="3">INDUSTRIAL</text>
+<rect class="lamp l2" x="180" width="26" height="8" rx="2" fill="#4fe3c6" filter="url(#glow)"/>
+<text class="lab lb2" x="216" y="9" font-size="13" letter-spacing="3">MIL-SPEC</text>
+<rect class="lamp l3" x="340" width="26" height="8" rx="2" fill="#8fe6f5" filter="url(#glow)"/>
+<text class="lab lb3" x="376" y="9" font-size="13" letter-spacing="3">HERITAGE</text>
+</g>
+</g>
+</g>
+</g>
+</svg>
