@@ -11,7 +11,7 @@
 
 AuxHUD turns a tablet, phone, touch laptop or spare monitor into touch-screen cockpit displays and switch panels for Star Citizen. A small hub app on your gaming PC reads the game's own local telemetry and game files, and serves the screens to your devices over your home Wi-Fi. The panel beside your HOTAS reads and works like part of the ship, and the **Ready Room** gives you a desk full of planning tools for before and after you fly.
 
-![The same cockpit in Industrial, Mil-Spec and Heritage](images/cockpit-themes.gif)
+![Industrial on the Combat layout, Mil-Spec in quantum travel, Heritage on the Mining layout](images/cockpit-themes.gif)
 
 ## Contents
 
@@ -31,11 +31,11 @@ Each style changes the whole cockpit, not only the colors: the screens, switches
 - **Mil-Spec:** military avionics. MFDs with bezel keys, annunciator panels, guarded and lever-lock switches, a disciplined night-friendly layout.
 - **Heritage:** the bridge of a classic capital ship. Slate-blue armored steel with cut corners, steel keys in dark niches, ice-blue slit lamps and glass readouts. It plays the game's own cockpit sounds, read from your install.
 
-![Heritage style](images/cockpit-heritage.jpg)
+![Heritage on the Flight layout, SHLD page](images/cockpit-heritage-flight.jpg)
 
 <p>
-  <img src="images/cockpit-industrial.jpg" alt="Industrial style" width="49%">
-  <img src="images/cockpit-milspec.jpg" alt="Mil-Spec style" width="49%">
+  <img src="images/cockpit-industrial-mining.jpg" alt="Industrial on the Mining layout, JOB page" width="49%">
+  <img src="images/cockpit-milspec-combat.jpg" alt="Mil-Spec on the Combat layout, PWR page" width="49%">
 </p>
 
 ## In the cockpit
