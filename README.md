@@ -15,6 +15,24 @@ AuxHUD turns a tablet, phone, touch laptop or spare monitor into touch-screen co
 
 **Works with Star Citizen 5.0.** The game sends far more than it used to, and it now asks for a passphrase before it sends anything. [Set that up first](#set-up-star-citizen-telemetry); it takes one copy and one paste.
 
+## Sneak peek: the new look
+
+AuxHUD is being redrawn, one style at a time. Mil-Spec is first. The keys have cut-in lettering that lights up, the lamps shine on the metal around them, and the levers follow your finger. **It isn't in the download yet**, and it can still change. Industrial and Heritage come after it.
+
+![The Flight layout in Mil-Spec today, then in the new look](images/new-look-wipe.webp)
+
+**Flight:** take off, flip through the MFD pages, then spool up and jump.
+
+![The new look in flight: takeoff, MFD pages and a quantum jump](images/new-look-flight.webp)
+
+**Party:** each crewmate's card shows where they are, with their health, shields and hull below.
+
+![The new Party page, with crew cards and signal keys](images/new-look-party.webp)
+
+**Systems:** the row of tabs is now one board. Tap a box to open it.
+
+![The new Systems board](images/new-look-systems.webp)
+
 ## New for 5.0
 
 - **Shields, hull and flight mode** on your screens, live from the game.
@@ -25,14 +43,14 @@ AuxHUD turns a tablet, phone, touch laptop or spare monitor into touch-screen co
 - **Ready-made panels** for the mining laser, remote turrets, scanning, landing, gun sights, speed and throttle, and body and air.
 - **Game performance** on the in-game overlay: FPS, frame times, ping, packet loss and server FPS.
 
-Every version's changes are on the [releases page](https://github.com/LungJuiceCough/auxhud/releases) and in #release-notes on [Discord](https://discord.gg/6G2VhpkDn7). An inventory finder and org tools are next: see [Coming soon](#coming-soon).
+Every version's changes are on the [releases page](https://github.com/LungJuiceCough/auxhud/releases) and in #release-notes on [Discord](https://discord.gg/6G2VhpkDn7). The newest one added orgs, an inventory of everything you own, and a crew notepad.
 
 ## Contents
 
-- [New for 5.0](#new-for-50) · [Coming soon](#coming-soon)
+- [Sneak peek: the new look](#sneak-peek-the-new-look) · [New for 5.0](#new-for-50)
 - [Three cockpit styles](#three-cockpit-styles)
 - [In the cockpit](#in-the-cockpit) · [MFD pages](#mfd-pages) · [Quantum travel](#quantum-travel) · [MINE](#mine-the-mining-solver) · [Games](#games) · [Arrange](#arrange-your-own-panels)
-- [The Ready Room](#the-ready-room): [Fitting](#fitting) · [Crew board](#crew-board) · [Market](#market) · [Services](#services) · [Careers and Trials](#careers-and-trials) · [Pilot log](#pilot-log) · [Star map](#star-map) · [Trade](#trade-desk) · [Mining](#mining-desk) · [more](#and-more)
+- [The Ready Room](#the-ready-room): [Fitting](#fitting) · [Crew board](#crew-board) · [Market](#market) · [Services](#services) · [Orgs](#orgs) · [Inventory](#inventory) · [Crew notepad](#crew-notepad) · [Careers and Trials](#careers-and-trials) · [Pilot log](#pilot-log) · [Star map](#star-map) · [Trade](#trade-desk) · [Mining](#mining-desk) · [more](#and-more)
 - [Logs and records](#logs-and-records) · [Party and friends](#party-and-friends) · [More than one screen](#more-than-one-screen) · [In-game overlay and OPS panel](#in-game-overlay-and-ops-panel)
 - [Install](#install) · [Set up Star Citizen telemetry](#set-up-star-citizen-telemetry) · [Connect a tablet or phone](#connect-a-tablet-or-phone)
 - [Ship controls](#ship-controls) · [Privacy: what goes online](#privacy-what-goes-online) · [Updates](#updates)
@@ -57,7 +75,7 @@ Each style changes the whole cockpit, not only the colors: the screens, switches
 
 **Controls that feel like hardware.** Breaker paddles, toggle and rocker switches, a gear handle, rotary knobs, a throttle quadrant, gauges, tapes, odometers and annunciator matrices. Switches throw, keys press down and lamps warm up, with switch sounds and vibration. Self destruct and eject sit under hinged covers, so you cannot set them off by accident.
 
-**A layout for every job.** Flight, Combat, Mining, Salvage, Travel, Custom and On Foot. The layout can switch by itself when you sit down, change seat or get up, and it remembers what you picked in each ship and seat. With the **AUTO** key on, it also switches when you go from combat to quantum, mining or salvage.
+**A layout for every job.** Flight, Combat, Mining, Salvage, Travel, Custom and On Foot. The layout can switch by itself when you sit down, change seat or get up, and it remembers what you picked in each ship and seat. With the **AUTO** key on, it also switches when you go from combat to quantum, mining or salvage. Pick the layout and MFD pages AUTO opens in **Systems → Device**, for all ships or for one.
 
 **Alerts** for overspeed, low fuel, gear, pull-up, a lost shield side, armistice zones, your crime stat and contracts running out, with an optional recorded voice. They all start off; switch on the ones you want in **Systems → Audio**.
 
@@ -104,7 +122,7 @@ Type the mass and resistance from your scan on the keypad. One lamp gives the an
 
 ### Games
 
-Press **PLAY** on the MFD for four small games while you wait on a loading screen or a long jump: crack a rock, load a cargo hold, fly an asteroid run or land a ship. Each screen keeps its own best scores.
+Press **PLAY** on the MFD for four small games while you wait on a loading screen or a long jump: crack a rock, load a cargo hold, fly an asteroid run or land a ship. Each screen keeps its own best scores, and a leaderboard shows how you compare with other pilots.
 
 ### Arrange your own panels
 
@@ -144,7 +162,7 @@ Parts inside the hull, like the power plant and quantum drive, show through it.
 
 ### Crew board
 
-Find people to fly with. Search pilot cards by what they fly and when they fly, sort by shared flying hours, and send a crew request. A request goes through the AuxHUD service, so your friend code is only shared when the other player accepts. Your own card is off until you switch it on in **Systems → Account** (needs an AuxHUD account). Link AuxHUD in the AuxHUD Discord to get the **VERIFIED** role.
+Find people to fly with. Search pilot cards by what they fly and when they fly, sort by shared flying hours, and send a crew request. A request goes through the AuxHUD service, so your friend code is only shared when the other player accepts. Your own card is off until you switch it on in **Systems → Account** (needs an AuxHUD account). Prove your game handle is yours with **VERIFY** in **Systems → Account**, and other players see **VERIFIED** next to it.
 
 ![Crew board](images/crew-board-industrial.gif)
 
@@ -160,6 +178,30 @@ Hire players for a job, or get hired: escort, hauling, medical rescue, mining, t
 
 ![Services](images/services-milspec.webp)
 
+### Orgs
+
+One place for your org, in the Ready Room and on the MFD while you fly. Make an org or join one with a code; you can be in up to three.
+
+- **People and chat:** your own ranks, a chat for everyone, one for officers, private chats, a notice board and who's on.
+- **Shared storage:** offer things from your inventory. They stay yours until you hand them over.
+- **Orders:** post what the org needs or wants made. Everyone sees who is bringing what and what is still missing.
+- **Blueprints:** see who in the org can make what. Sharing yours is off until you switch it on.
+- **Muster:** plan an op, and the AuxHUD bot posts it in your org's Discord server, where people pick a seat or bring a ship.
+
+### Inventory
+
+Every item you own and where it is. The list fills in from the game log as you play: what you wear, and what is in each station's storage and each ship. Search it all at once, and add, move or fix items by hand.
+
+![Inventory, Industrial](images/inventory-industrial.webp)
+
+- **Materials:** every batch you have, by quality, amount and place. **I MADE THIS** works out the quality of what you crafted.
+- **ON ME:** see yourself in the gear you have on, and tap a piece to open it.
+- **SCAN:** move the mouse over the boxes in a storage, and AuxHUD reads each name and number. Nothing is saved until you say so.
+
+### Crew notepad
+
+Draw and write on up to eight pages. In a party, everyone works on the same **CREW PAD** live, each in their own color. **MY NOTES** stays on your PC. You can also open the pad on the MFD, in the OPS panel, or in a window over the game.
+
 ### Careers and Trials
 
 Your profile is a banner that moves. Every career has its own cloth, patch and border, and trials add scenes, lettering and medals on top.
@@ -169,13 +211,13 @@ Your profile is a banner that moves. Every career has its own cloth, patch and b
   <img src="images/profile-banners-2.webp" alt="Animated profile banners: Security, Industry and Medic at level 30" width="49%">
 </p>
 
-- **Careers:** jobs you work and market sales earn XP in seven careers: Outlaw, Trader, Security, Medic, Hauler, Industry and Crew. Every 5 levels is a new rank with its own patch and banner, and the borders move at level 30. Other pilots see your rank, patch and lettering next to your callsign.
-- **Trials:** 40 hard one-time challenges that AuxHUD tracks while you fly, plus three secret ones. For example, cut your engines at 5,000 m, restart them below 300 m and land. 25 of them unlock something to wear: a moving scene behind your banner, special lettering for your callsign, or a medal. You can wear up to four medals.
+- **Careers:** contracts, trade runs, mined or salvaged loads, jobs and market sales earn XP in seven careers: Outlaw, Trader, Security, Medic, Hauler, Industry and Crew. Every 5 levels is a new rank with its own patch and banner, and the borders move at level 30. Other pilots see your rank, patch and lettering next to your callsign.
+- **Trials:** more than 40 hard one-time challenges that AuxHUD tracks while you fly, a few of them secret. For example, cut your engines at 5,000 m, restart them below 300 m and land. Many of them unlock something to wear: a moving scene behind your banner, special lettering for your callsign, or a medal. You can wear up to four medals.
 - **Weekly runs:** three jobs with an extra rule and one stunt, new every Monday at 00:00 UTC.
 
 ![Trials](images/trials-heritage.webp)
 
-Market, Services, Careers and Trials need a free AuxHUD account (sign in with Discord in **Systems → Account**).
+Market, Services, Orgs, Careers and Trials need a free AuxHUD account. Sign in from **Systems → Account**, with Discord or with your game handle and a password.
 
 ### Pilot log
 
@@ -207,7 +249,7 @@ Every named place in a system, from your own game files. Tap a planet and the ma
 
 ### Trade desk
 
-The best cargo runs for your ship's hold and your funds, with the reason a run stops where it does (hold full, stock, demand or funds). It also has a price board for each commodity, and your own runs and profit per hour read from the game log. **SHOW ON STAR MAP** draws the route.
+The best cargo runs for your ship's hold and your funds, with the reason a run stops where it does (hold full, stock, demand or funds). It also has a price board for each commodity, and your own runs and profit per hour read from the game log. **SHOW ON STAR MAP** draws the route. **HISTORY** shows a price over 30 or 90 days, and **PRICE WATCH** tells you when a price crosses the line you set.
 
 ![Trade desk](images/trade-industrial.webp)
 
@@ -238,7 +280,7 @@ The Executive Hangar's door lights, a countdown to the next open or close, and t
 - **Earnings:** aUEC per hour by ship and by activity.
 - **Records** and **Replay:** a service record for each ship, and any Black Box flight played back, or two side by side.
 - **Shopping:** browse every item sold in shops with prices, pick the shops with the fewest stops or the lowest cost, and share a squad cart with your party. Items you buy in game tick themselves off.
-- **Patch:** after a game update, AuxHUD compares the new build with the last one and tells you what changed for you, such as a keybind that lost its key or a ship that was renamed.
+- **Patch:** after a game update, AuxHUD compares the new build with the last one and tells you what changed for you, such as a keybind that lost its key, or new numbers on a ship you fly.
 - **Stream:** overlays for OBS on the PC: flight, health, crew, deaths, earnings, ship record, a session recap and a live strip chart.
 
 <p>
@@ -271,7 +313,7 @@ Fly with friends who also run AuxHUD, and keep an eye on each other from the **P
 2. Share your friend code (`FRD-…`) with a friend and enter theirs, or meet them on the [crew board](#crew-board). Once you have both accepted, the friend shows in your list as OFFLINE, ONLINE, IN GAME or IN PARTY.
 3. Choose **HOST PARTY**, then **INVITE** a friend, or ask to **JOIN** a friend's party. The host always decides who gets in, including friends of other crewmates.
 
-A chime and a vibration go off when a crewmate goes down, and you can see how long they have been down and who is near them. Crewmates can send each other **crew signals**, share mission plans, pay splits and loadouts, and fill a **squad cart** together.
+A chime and a vibration go off when a crewmate goes down, and you can see how long they have been down and who is near them. Tap a crew card to open that person's **crew file**. The host can split the crew into **squads**, pick a lead for each and give people jobs for the night. Crewmates can send each other **crew signals** (and make up to six of their own), share mission plans, pay splits and loadouts, and fill a **squad cart** together.
 
 <p>
   <img src="images/friends-industrial.webp" alt="Friends list" width="49%">
@@ -280,7 +322,7 @@ A chime and a vibration go off when a crewmate goes down, and you can see how lo
 
 Requests and invites arrive at the bell in the top bar, on every screen.
 
-What a party shares: your callsign, health, downed or dead state, place, ship and seat, on 5.0 also your crime stat, shields, hull, suit oxygen and quantum route, your part in crew trials, and the plans, splits, carts and loadouts you choose to send, only with the crew in your party. Friends see only whether you are online, in game or in a party (or nothing, with **APPEAR OFFLINE**). Hubs connect to each other directly: the host's hub asks your router to open one party port (47123 by default), or connects by hole punching. The public Hyperswarm network is used only to find each other. No AuxHUD server is involved in the link. Your friends list stays on your PC.
+What a party shares: your callsign, health, downed or dead state, place, ship and seat, on 5.0 also your crime stat, shields, hull, fuel, suit oxygen, food, water, temperature, radiation, heart rate, tracked contract and quantum route, your notes on the crew pad, your part in crew trials, and the plans, splits, carts and loadouts you choose to send, only with the crew in your party. Friends see only whether you are online, in game or in a party (or nothing, with **APPEAR OFFLINE**). Hubs connect to each other directly: the host's hub asks your router to open one party port (47123 by default), or connects by hole punching. The public Hyperswarm network is used only to find each other. No AuxHUD server is involved in the link. Your friends list stays on your PC.
 
 ## More than one screen
 
@@ -299,36 +341,14 @@ What a party shares: your callsign, health, downed or dead state, place, ship an
 
 Both draw over the game on the gaming PC. They need the game in **Borderless**, and they never hook into it.
 
-- **Overlay bar:** server and shard, crime stat, party lamp, clock and FPS, toggled with Ctrl+Shift+F12. More readouts are in **Systems → Overlay**: frame times, GPU, video memory, ping, packet loss and server FPS. These numbers come from the game on 5.0, so turn on **Game Telemetry Debug Info** in the game's options.
-- **OPS panel:** press **F3** to read and answer messages, see your crew, send crew signals and work your jobs and orders. **F3** or **ESC** gives the keyboard back to the game.
+- **Overlay bar:** server and shard, crime stat, party lamp, clock and FPS, toggled with **Insert**. More readouts are in **Systems → Overlay**: frame times, GPU, video memory, ping, packet loss and server FPS. These numbers come from the game on 5.0, so turn on **Game Telemetry Debug Info** in the game's options.
+- **OPS panel:** press **F3** to read and answer messages, see your crew, send crew signals and work your jobs and orders. There is a tab for the crew notepad too. **F3** or **ESC** gives the keyboard back to the game.
 - **OPS cards:** a card slides in for job offers, orders, messages, invites and a crewmate going down. Hold **8** to accept, or press **Delete** for later. You can change the keys or switch the cards off.
 
 <p>
   <img src="images/ops-panel-industrial.webp" alt="OPS panel, messages, Industrial" width="40%">
   <img src="images/ops-crew-milspec.webp" alt="OPS panel, crew, Mil-Spec" width="40%">
 </p>
-
-## Coming soon
-
-None of this is in the download yet, and it can still change.
-
-### Inventory
-
-Every item you own and where it is. AuxHUD works the list out from your game log as you play: what you wear, what is in each station's storage, and what is in each ship. Search it all at once, filter by kind, size, grade or quality, and see your crafted items with their quality. You can also add, move and correct items by hand.
-
-![Inventory, Industrial](images/inventory-industrial.webp)
-
-### Orgs
-
-One place for your org, in the Ready Room and on the MFD while you fly. It is being built in stages:
-
-1. **People and chat:** invites, your own ranks, group chats, a notice board and who's on.
-2. **Shared storage:** what the org has together, asking for items, and looking at each other's inventories with permission.
-3. **Orders:** ask for a crafted item and see who can make it, what is missing and who is bringing it.
-
-![Org page, design preview](images/org-preview-industrial.webp)
-
-More is planned after that. Ideas and requests are welcome on [Discord](https://discord.gg/6G2VhpkDn7).
 
 ## Requirements
 
@@ -346,7 +366,7 @@ Download from the [latest release](https://github.com/LungJuiceCough/auxhud/rele
 | `AuxHUD-<version>.apk` | Android app (optional). Allow "install unknown apps" for your browser or file manager when asked. |
 | `SHA256SUMS.txt` | Checksums. In PowerShell, `Get-FileHash .\<file>` should print the same value. |
 
-The Windows files are not code-signed yet, so Windows SmartScreen may say "Windows protected your PC". Choose **More info**, then **Run anyway**.
+The Windows files are code-signed. Windows SmartScreen may still warn about a new version. If it does, choose **More info**, then **Run anyway**.
 
 The first time it runs on the PC, a short setup walks you through the game link, pairing a screen, the network check and Keys mode. You can open it again from **Systems → Setup**.
 
@@ -358,13 +378,13 @@ AuxHUD reads the game's local telemetry service, which is off by default.
 2. In the game's options, select **Game Telemetry Passphrase** to copy it. Star Citizen 5.0 sends nothing to other apps without it.
 3. Back in **Systems → Game link**, press **PASTE**.
 
-You only do this once, unless you make a new passphrase in the game. The passphrase stays on your PC.
+You only do this once, unless you make a new passphrase in the game. The passphrase stays on your PC. To control the ship from your screens, also turn on **Game Telemetry Actions** in the game's options.
 
 To do step 1 by hand, add these lines to `StarCitizen\LIVE\user.cfg`:
 
 ```
 grpc.client.server.enabled = 1
-grpc.client.server.port = 50051
+grpc.client.server.port = 2942
 server.game.telemetry.enabled = 1
 server.game.telemetry.trigger.actions.enabled = 1
 ```
@@ -412,7 +432,7 @@ The **CTRL** key in the bottom bar sets how your screens control the ship:
 
 ## Privacy: what goes online
 
-Only devices you pair can connect, and only on your home network. There is no remote access from outside your home. **Systems → Privacy** lists everything that leaves your PC, and why, each with its own switch at the PC:
+Only devices you pair can connect, and only on your home network. There is no remote access from outside your home. These are the main parts. **Systems → Privacy** has the full list of what leaves your PC, and why:
 
 | Part | What it does | Starts |
 | --- | --- | --- |
@@ -421,9 +441,11 @@ Only devices you pair can connect, and only on your home network. There is no re
 | Executive Hangar timing | Downloads the community tracker's timing twice a day. Nothing about you is sent. | On |
 | Party and friends | Hub-to-hub links with the friends you add (see above). | On |
 | Announcer callsigns | Downloads the announcer's voice once (about 115 MB), so it can say your friends' callsigns. Speech is made on your PC. | On, once you have a friend or crewmate |
-| AuxHUD account | Optional sign-in with Discord on the PC. Needed for the crew board, market, services, careers, trials, loadout links and Discord posts. | Off until you sign in |
+| AuxHUD account | Optional sign-in on the PC, with Discord or your game handle. Needed for the crew board, market, services, orgs, careers, trials, loadout links and Discord posts. | Off until you sign in |
 | Market and Services | Your shop, ads, orders, jobs and messages, through the AuxHUD service. Messages are not end-to-end encrypted; the AuxHUD team reads one only if it is reported. | Off until you open a shop, order or post |
 | Careers and Trials | Your callsign, what you wear, and the results of trials you finish, through the AuxHUD service. | On once you sign in; switches in **Systems → Account** |
+| Orgs | Your org's chats, storage, orders and ops, and what you choose to share, through the AuxHUD service. | Off until you make or join an org |
+| Games leaderboard | Your callsign and best scores in the MFD games. | On once you sign in |
 | Crew board | Your pilot card and crew requests, through the AuxHUD service. | Off until you switch it on |
 | Discord posts | A pilot log summary or a loadout, only when you press Send or Post. | Off until you switch it on |
 
@@ -466,7 +488,7 @@ This is for Star Citizen 5.0. Anything the game does not send shows as unavailab
 - **Keys do nothing**: check that **CTRL** is not on Off. **Allow key mode on this hub** must be on at the PC (**Systems → Keys**) and Star Citizen must be the active window (or switch on **Bring game to front for key presses**).
 - **Friends can't reach your party**: the link lamps under **PARTY → FRIENDS & SETUP** show DIRECT, PUNCHED or NO LINK. If your router does not open the port by itself, forward TCP port 47123 to the PC by hand, or let a friend with a direct link host.
 - Settings, layouts, loadouts and flight logs are kept in `%APPDATA%\AuxHUD\data`. The installer and the portable app share them. Uninstalling keeps them.
-- Still stuck? Ask on [Discord](https://discord.gg/6G2VhpkDn7).
+- Still stuck? Write to the AuxHUD team from **Systems → Help**, or ask on [Discord](https://discord.gg/6G2VhpkDn7).
 
 ## Known limitations
 
@@ -474,7 +496,6 @@ This is for Star Citizen 5.0. Anything the game does not send shows as unavailab
 - Some data is not provided by the game yet (see the table above). AuxHUD shows it as unavailable rather than guessing.
 - Prices are reported by players and can be out of date. Each list shows its date.
 - The MINE page and Fitting's sustained DPS use community rules, not numbers from the game. Both say so on screen.
-- The Windows downloads are not code-signed yet.
 
 ## License and disclaimer
 
