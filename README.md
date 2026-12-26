@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="images/auxhud-banner.svg" alt="AuxHUD" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/auxhud-logo-dark.webp">
+    <img src="images/auxhud-logo-light.webp" alt="AuxHUD" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/auxhud-tagline-dark.svg">
+    <img src="images/auxhud-tagline-light.svg" alt="Touch-screen cockpit displays for Star Citizen. Industrial, Mil-Spec and Heritage." width="88%">
+  </picture>
 </p>
 
 <p align="center">
